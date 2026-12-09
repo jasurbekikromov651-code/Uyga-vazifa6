@@ -6,3 +6,4 @@
 >>>>>>> 5625e4064034b5769e83d41e1cde10c2a29c2f6a
 # Uyga-vazifa3
 # Uyga-vazifa5
+# Uyga-vazifa5
