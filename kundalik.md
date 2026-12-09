@@ -1,2 +1,2 @@
-Bugun Git va GitHub mavzusini o'rgandim.
+Bugun branch va merge buyruqlarini sinab ko'rdim.
 Dars juda qiziqarli o'tdi.
