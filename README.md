@@ -7,3 +7,4 @@
 # Uyga-vazifa3
 # Uyga-vazifa5
 # Uyga-vazifa5
+# Uyga-vazifa5
